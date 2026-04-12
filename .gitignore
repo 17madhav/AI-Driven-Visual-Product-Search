@@ -1,0 +1,6 @@
+venv/
+data/
+hf_cache/
+__pycache__/
+*.log
+metadata.json
